@@ -1,0 +1,42 @@
+.app-container {
+  text-align: center;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background-color: #121212;
+  min-height: 100vh;
+}
+
+textarea {
+  width: 80%;
+  height: 120px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  background-color: #61dafb;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.result {
+  margin-top: 30px;
+  text-align: left;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.status {
+  color: #61dafb;
+  margin-top: 15px;
+}
